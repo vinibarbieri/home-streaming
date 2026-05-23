@@ -1,0 +1,6 @@
+.env
+*.log
+config/
+gluetun/
+.DS_Store
+Thumbs.db
